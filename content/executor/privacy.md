@@ -1,5 +1,6 @@
 +++
 title = 'Executor Google Drive Privacy Policy'
+aliases = ['/executor-drive/privacy/']
 +++
 
 Effective December 26, 2026

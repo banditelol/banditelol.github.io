@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ .Title }}</title>
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="stylesheet" href="{{ "executor/site.css" | relURL }}">
+</head>
+<body>
+  <header>
+    <nav aria-label="Executor">
+      <a href="{{ "executor/" | relURL }}">Executor</a>
+      <a href="{{ "executor/privacy/" | relURL }}">Privacy Policy</a>
+      <a href="{{ "executor/terms/" | relURL }}">Terms of Service</a>
+    </nav>
+  </header>
+  <main>
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+  </main>
+</body>
+</html>

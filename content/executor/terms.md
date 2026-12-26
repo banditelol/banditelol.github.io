@@ -1,5 +1,6 @@
 +++
 title = 'Executor Google Drive Terms of Service'
+aliases = ['/executor-drive/terms/']
 +++
 
 Effective December 26, 2026

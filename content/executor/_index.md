@@ -1,8 +1,12 @@
 +++
-title = 'Executor Google Drive integration'
+title = 'Executor'
+aliases = ['/executor-drive/']
+outputs = ["HTML"]
 +++
 
-Aditya Rachman Putra operates this Google Drive integration in a self-hosted instance of Executor. It is for the operator and invited users.
+Executor is a self-hosted service that connects tools to an assistant. Aditya Rachman Putra operates this deployment for himself and invited users.
+
+## Google Drive integration
 
 The integration lets connected users find files and folders, read file details, and retrieve files for tasks they request. One example is checking a Drive PDF for records from a specific year. The connector also supports file and sharing changes when a user requests them.
 
